@@ -746,6 +746,7 @@ footer span { font-size: .56rem; letter-spacing: .16em; text-transform: uppercas
         <button class="filter-btn" data-filter="nlp">NLP</button>
         <button class="filter-btn" data-filter="recsys">RecSys</button>
         <button class="filter-btn" data-filter="stats">Stats</button>
+        <button class="filter-btn" data-filter="biostat">Biostat</button>
       </div>
     </div>
 
@@ -837,6 +838,48 @@ footer span { font-size: .56rem; letter-spacing: .16em; text-transform: uppercas
         </div>
       </div>
 
+      <div class="pf-card" data-cat="biostat stats mlops">
+  <div class="pf-img">
+    <div class="pf-img-placeholder">
+      <svg viewBox="0 0 24 24"><path d="M3 3v18h18"/><path d="M7 16l4-8 4 4 4-8"/></svg>
+    </div>
+  </div>
+  <div class="pf-body">
+    <p class="pf-cat">Biostatistique · Analyse de survie · Projet académique</p>
+    <h3 class="pf-name">Analyse de survie · Attrition RH</h3>
+    <p class="pf-desc">Pipeline complet d'analyse de survie sur 1 470 employés (237 événements, données censurées). Kaplan-Meier, loi de Weibull, tests log-rank par groupe, régression de Cox multivariée, sélection backward AIC, test des hasards proportionnels.</p>
+    <p class="pf-metrics">Concordance Cox : 0.895 · rang 7/17 en analyse de survie (M2)</p>
+    <div class="pf-tags">
+      <span class="pf-tag">R</span><span class="pf-tag">survival</span>
+      <span class="pf-tag">Kaplan-Meier</span><span class="pf-tag">Cox</span>
+      <span class="pf-tag">Weibull</span><span class="pf-tag">stepAIC</span>
+      <span class="pf-tag">cox.zph</span><span class="pf-tag">pROC</span>
+    </div>
+  </div>
+</div>
+
+<div class="pf-card" data-cat="biostat stats">
+  <div class="pf-img">
+    <div class="pf-img-placeholder">
+      <svg viewBox="0 0 24 24"><path d="M3 3v18h18"/><circle cx="9" cy="9" r="2"/><circle cx="15" cy="15" r="2"/><path d="M9 9l6 6"/></svg>
+    </div>
+  </div>
+  <div class="pf-body">
+    <p class="pf-cat">Biostatistique · Données longitudinales · Projet académique</p>
+    <h3 class="pf-name">Modèles mixtes longitudinaux · PSA &amp; Qualité de vie</h3>
+    <p class="pf-desc">Deux analyses sur données de santé réelles. Modèles linéaires mixtes quadratiques (lmer) sur trajectoires PSA avec données manquantes informatives. Modèle cumulatif ordinal (clmm) sur symptômes de diarrhée (Gemcitabine vs Folfirinox), avec courbes ROC par seuil.</p>
+    <p class="pf-metrics">1 470 obs. · données censurées · interaction temps × traitement</p>
+    <div class="pf-tags">
+      <span class="pf-tag">R</span><span class="pf-tag">lme4</span>
+      <span class="pf-tag">ordinal</span><span class="pf-tag">lmer</span>
+      <span class="pf-tag">clmm</span><span class="pf-tag">MuMIn</span>
+      <span class="pf-tag">pROC</span><span class="pf-tag">naniar</span>
+    </div>
+  </div>
+</div>
+
+      
+
     </div>
   </div>
 </section>
@@ -859,6 +902,9 @@ footer span { font-size: .56rem; letter-spacing: .16em; text-transform: uppercas
       <span class="kw">Power BI</span><span class="kw">Plotly</span>
       <span class="kw">R</span><span class="kw">NumPy · SciPy · Pandas</span>
       <span class="kw">Modélisation stochastique</span>
+      <span class="kw">Kaplan-Meier · Cox · Weibull</span>
+      <span class="kw">Modèles mixtes (lme4)</span>
+      <span class="kw">CamemBERT</span>
     </div>
   </div>
 </section>
